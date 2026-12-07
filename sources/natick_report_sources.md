@@ -1,5 +1,7 @@
 # Natick Report Source Review for Jeffrey Alderson
 
+> December 7, 2026 update: see [Town Meeting and snow committee review](natick_town_meeting_2025_2026.md) for the expanded March 2025–present inventory, including direct quotations and newer articles. The 25-result review below is historical.
+
 Scope: all 25 article results from five Natick Report search-result pages for `Jeff Alderson`, fetched and reviewed from article-body text.
 
 Search pages saved as `data/natick_search_page1.html` through `data/natick_search_page5.html`; extracted result list saved as `data/natick_report_search_results.tsv`.

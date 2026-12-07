@@ -1,5 +1,7 @@
 # Jeffrey Alderson Source Dossier
 
+> December 7, 2026 update: [Natick Town Meeting and snow committee review](natick_town_meeting_2025_2026.md) adds Natick Report sources N26–N45. The November 2026 committee interview and October 2026 meeting recap provide direct local reporting on Alderson’s actions and remarks, but do not alone establish biography notability. The summary below predates these additions.
+
 Working status: evidence file for a proposed Wikipedia Articles for Creation submission.
 
 Review principle: use only verifiable sources in the article draft.

@@ -16,7 +16,10 @@ This project contains materials for a proposed Wikipedia Articles for Creation s
 - `sources/mit_open_learning_sources.md` - dedicated review of MIT Open Learning source for MATLAB Grader / MathWorks context.
 - `sources/mathworks_matlab_grader_sources.md` - dedicated review of MathWorks, MATLAB Grader, IEEE, IN4OBE, YouTube, and ResearchGate publication-list sources.
 - `sources/education_sources.md` - dedicated review of education credential and graduate coursework sources.
-- `sources/natick_report_sources.md` - dedicated review of all 25 Natick Report search-result articles.
+- `sources/mma_moderator_toolkit_sources.md` - assessment of the 2026 MMA agenda and the moderator toolkit and civic-education repositories.
+- `sources/natick_report_sources.md` - historical review of 25 Natick Report search-result articles.
+- `sources/natick_town_meeting_2025_2026.md` - expanded Town Meeting and sidewalk snow committee review, March 2025 through December 2026.
+- `data/natick_report_2025-2026_search_inventory.csv` - full publisher-index search inventory and scope notes.
 - `sources/natick_patch_sources.md` - dedicated review of Natick Patch sources.
 - `sources/metrowest_daily_news_sources.md` - dedicated review of MetroWest Daily News search and related election sources.
 - `sources/wicked_local_sources.md` - dedicated review of Wicked Local sources.
