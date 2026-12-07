@@ -36,6 +36,7 @@ More reporting, including the 2025 transfer of the moderator's gavel, appears in
 
 These records can help verify particular facts, but do not by themselves establish independent coverage:
 
+- [Natick Veterans oral history](sources/natick_veterans_sources.md): the hosting page summarizes Air Force service, and the recorded interview provides first-person detail. Review the video before relying on auto-generated transcript wording.
 - [PESC nominee biography, March 2009](sources/pesc_nomination_2009_review.md): identifies Alderson's ConnectEDU liaison role and reports an August 2006 transcript-standard milestone. The historical “first” claim is attributed and remains independently unconfirmed; the full original PDF was not retrievable during the latest review.
 - [Eduventures and Encoura research](sources/eduventures_archive_search_2026-12-07.md): includes Alderson's authored work and employer announcements, including a 2016 article on Hobsons. These establish publication history and provide leads for independent reporting.
 - [MMA and civic-education project notes](sources/mma_moderator_toolkit_sources.md): documents a moderator toolkit, a Natick civic-education project, and the limits of the available evidence about the 2026 MMA meeting. The association has not endorsed the toolkit.
@@ -46,7 +47,7 @@ For a living person, check every claim against the underlying published source, 
 ## Repository guide
 
 - [Source dossier](sources/source_dossier.md) · [CSV](dossier/source_dossier.csv) · [Excel](dossier/source_dossier.xlsx): source descriptions, links, assessments and citation leads. The spreadsheet and CSV are a working inventory, not a claim that each entry is suitable for Wikipedia.
-- [Source reviews](sources/): detailed notes grouped by topic, including [PESC](sources/pesc_sources.md), [education technology](sources/encoura_eduventures_sources.md), [Natick](sources/natick_town_meeting_2025_2026.md), [military and education](sources/education_sources.md), and [unverified leads](sources/unverified_publication_leads.md).
+- [Source reviews](sources/): detailed notes grouped by topic, including [PESC](sources/pesc_sources.md), [education technology](sources/encoura_eduventures_sources.md), [Natick](sources/natick_town_meeting_2025_2026.md), [military interview](sources/natick_veterans_sources.md), [education](sources/education_sources.md), and [unverified leads](sources/unverified_publication_leads.md).
 - [Research review and plan](afc/research_review_2026-12-07.md): the December 2026 assessment; later source reviews may add evidence and should be read alongside it.
 - [Submission guide](afc/submission_guide.md) · [checklist](afc/checklist.md) · [disclosure notes](afc/submission_note.md): practical instructions for requesting independent consideration.
 - [Historical draft](drafts/article_draft.wikitext) · [historical outline](drafts/outline_and_justification.md): research history only; see the AI-policy note above. The outdated June 2026 readiness assessment has been removed from this README; the prior version is available in Git history.
