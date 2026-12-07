@@ -1,3 +1,5 @@
+> Historical assessment: the December 2026 [research review](../afc/research_review_2026-12-07.md) supersedes the submission-readiness conclusions below. The draft has uncertain authorship and is not paste-ready.
+
 # Proposed Outline and AfC Justification
 
 Proposed title: `Jeffrey Alderson`

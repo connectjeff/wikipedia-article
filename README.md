@@ -1,5 +1,7 @@
 # Wikipedia AfC Proposal Project
 
+> **Current review, December 7, 2026:** Start with [Research review and plan](afc/research_review_2026-12-07.md) and [Submission guide](afc/submission_guide.md). Older readiness assessments below are historical and overstate readiness. Do not submit the existing wikitext: its authorship is uncertain, and current Wikipedia rules prohibit LLM-generated or rewritten article prose. The independent-coverage case remains weak.
+
 This project contains materials for a proposed Wikipedia Articles for Creation submission for `Jeffrey Alderson`.
 
 ## Key Files

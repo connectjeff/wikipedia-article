@@ -1,15 +1,12 @@
-# AfC Readiness Checklist
+# Pre-request checklist
 
-- [x] Source dossier created in Excel format: `dossier/source_dossier.xlsx`
-- [x] CSV companion created: `dossier/source_dossier.csv`
-- [x] Human-readable source review created: `sources/source_dossier.md`
-- [x] Reviewed sources saved under `data/`
-- [x] Draft article created: `drafts/article_draft.wikitext`
-- [x] Outline and justification created: `drafts/outline_and_justification.md`
-- [x] COI/AfC submission note created: `afc/submission_note.md`
-- [x] Education and military-service claims reviewed against public source support; private transcripts and DD214 are not used as article citations.
-- [x] As-is submission posture reviewed: current draft is concise, neutral, and limited to currently verified published sources.
-- [ ] Subject should review all factual claims before submission.
-- [ ] Subject should add COI disclosure on Wikipedia user page or draft talk page.
-- [ ] Optional: continue looking for stronger independent biographical or trade-publication sources after submission or before any resubmission.
-- [ ] Do not add blocked, private, or unverified sources to the draft article.
+- [ ] Read [research review and plan](research_review_2026-12-07.md) and [beginner's guide](submission_guide.md).
+- [ ] Search for existing articles, drafts and requests under both Jeff and Jeffrey Alderson.
+- [ ] Find and assess substantial independent secondary coverage directly discussing the subject; record source details and passages.
+- [ ] Ask at the Teahouse for a source assessment and disclose the connection.
+- [ ] Choose Requested Articles or, if a compliant human-written draft is ready, Articles for Creation.
+- [ ] Verify each claim and citation against its source. Do not rely on private records, affiliation, or project context as proof of notability.
+- [ ] Establish draft authorship and comply with Wikipedia's current LLM and copyright rules. Do not paste the historical project draft merely after reviewing it.
+- [ ] Disclose the actual conflict of interest publicly; check paid-editing disclosure rules if applicable.
+- [ ] Preview and save; for AfC, submit separately and verify the waiting notice.
+- [ ] Save the URL and monitor responses; address feedback before any resubmission.

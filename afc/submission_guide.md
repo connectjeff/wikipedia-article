@@ -1,114 +1,43 @@
-# AfC Submission Guide
+# Beginner's guide to requesting a Wikipedia article
 
-Purpose: use the materials in this project to create `Draft:Jeffrey Alderson` on Wikipedia and submit it through Articles for Creation with a clear conflict-of-interest disclosure.
+Updated December 7, 2026. Start with [the research review and plan](research_review_2026-12-07.md). This guide assumes you are Jeffrey “Jeff” Alderson, the proposed subject. If that is incorrect, adapt the disclosure to your actual relationship.
 
-## Before You Start
+## First, understand the two routes
 
-Use these project files:
+- **Requested Articles:** You add a short request to a public list so that a volunteer might choose to research and write an article. Most requests are never written. A listing is not an approval or a review queue. [Wikipedia's explanation](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles).
+- **Articles for Creation (AfC):** You submit a complete draft for a volunteer reviewer to assess. If accepted, the reviewer publishes it as an article. Because this article is about you, Wikipedia advises using AfC rather than creating an article about yourself directly. [AfC instructions](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_creation); [conflict-of-interest guideline](https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest).
 
-- `drafts/article_draft.wikitext` - the article text to paste into the Wikipedia draft editor.
-- `afc/submission_note.md` - COI disclosure text for your user page, draft talk page, and AfC submission comment.
-- `afc/checklist.md` - final pre-submission checklist.
-- `sources/source_dossier.md` - source-quality notes for your own review.
-- `dossier/source_dossier.xlsx` - spreadsheet dossier for internal review.
+**Recommendation:** The current sources present a weak case for a standalone biography. Search for stronger independent coverage and ask for advice first. Use the Requested Articles route if you want to invite another editor to consider the topic; use AfC when an eligible, human-written draft and stronger evidence are ready. You may proceed with the evidence you have, but a request or draft may be declined or ignored.
 
-Do not upload or cite files in `archive/private_records/`. Those transcript PDFs are archived for internal project records only. Wikipedia should rely on the published sources already cited in `drafts/article_draft.wikitext`.
+Wikipedia currently prohibits LLMs from generating or rewriting article content, with limited exceptions such as basic corrections to your own writing. Do not copy the existing project wikitext or an AI-written replacement into a draft unless its authorship and compliance are established. Personally reviewing AI-written article text is not itself an exception. A human can consult original sources and write independently, or an independent editor can choose to do so. See [Wikipedia's LLM policy](https://en.wikipedia.org/wiki/Wikipedia:Large_language_models). The sample disclosure below is an administrative talk-page statement, not article prose; review and adapt it yourself.
 
-Use Wikipedia's source editor for this draft, not VisualEditor, because `drafts/article_draft.wikitext` already contains citation templates, AfC markup, comments, and category comments in wikitext form.
+## Preparation for either route
 
-## Wikipedia Pages You Will Use
+1. Create an account at [Create account](https://en.wikipedia.org/wiki/Special:CreateAccount), or log in. Your edits and edit history are public; choose a username accordingly.
+2. Search Wikipedia for **Jeff Alderson** and **Jeffrey Alderson**, including [all article and draft namespaces](https://en.wikipedia.org/wiki/Special:Search). Search the existing request lists too. Check alternative spellings and whether a page is about a different person. If a draft or article already exists, do not create a duplicate; ask at the [Teahouse](https://en.wikipedia.org/wiki/Wikipedia:Teahouse) how to proceed.
+3. Read the original sources, starting with the linked table in the research review. Select the strongest independent sources that discuss you directly and in detail. Record the title, author, publisher, date, link and relevant pages. A source can be offline or paywalled; a reviewer must be able to identify and check it. Avoid counting a source about a project as coverage of you if it does not discuss you.
+4. Disclose your connection. On your [user page](https://en.wikipedia.org/wiki/Special:MyPage), click **Create** or **Edit**, add a statement in your own words, preview, and save. You can also disclose on a draft's talk page or in the relevant discussion. For example, if accurate:
 
-- Create account or log in: `https://en.wikipedia.org/wiki/Special:CreateAccount`
-- Your user page: `https://en.wikipedia.org/wiki/Special:MyPage`
-- Article Wizard: `https://en.wikipedia.org/wiki/Wikipedia:Article_wizard`
-- Articles for Creation overview: `https://en.wikipedia.org/wiki/Wikipedia:Articles_for_creation`
-- Draft page to create: `https://en.wikipedia.org/wiki/Draft:Jeffrey_Alderson`
-- Draft talk page for COI disclosure: `https://en.wikipedia.org/wiki/Draft_talk:Jeffrey_Alderson`
-- Conflict of interest guidance: `https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest`
-- Autobiography guidance: `https://en.wikipedia.org/wiki/Wikipedia:Autobiography`
-- Biographies of living persons policy: `https://en.wikipedia.org/wiki/Wikipedia:Biographies_of_living_persons`
+   > I am Jeffrey Alderson, the subject of the proposed article. I have a conflict of interest and am seeking independent editorial review.
 
-## Current Guidance Check
+   If you receive compensation to edit, additional disclosure rules apply: see [paid-contribution disclosure](https://en.wikipedia.org/wiki/Wikipedia:Paid-contribution_disclosure). Do not imply you are independent.
+5. Optional but recommended: visit the [Teahouse](https://en.wikipedia.org/wiki/Wikipedia:Teahouse), choose the option to ask a question, disclose that you are the subject, link two or three of the best available sources and ask whether their coverage is sufficiently independent and substantial for a biography. Include the sources' limitations rather than portraying quotes or listings as profiles. Follow the page's signing instructions; in source editing, `~~~~` adds your signature. Your question and disclosure will be public.
 
-Checked June 9, 2026 against the Wikipedia pages listed above. No process change requires a different project workflow. The correct posture remains:
+## Route A: Ask a volunteer to consider writing it
 
-- Create or edit the article in draft space as `Draft:Jeffrey Alderson`.
-- Disclose the conflict of interest clearly before or at submission.
-- Submit through Articles for Creation rather than moving the article to mainspace yourself.
-- Keep the draft neutral, concise, and limited to published sources.
-- Keep the local dossier as review support only; do not cite project files, private transcripts, or unverified source leads in Wikipedia.
-- Do a human editorial pass before submission. Articles for Creation warns that articles generated entirely by large language models may be rejected, so treat this project draft as source-organized working material that you personally review, verify, and adopt before saving it on Wikipedia.
+1. Open [Requested articles: Biography](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Biography). The page links to requests by profession and nationality and says to add to both if possible. Follow the links to a suitable specific category; for example, [by nationality, United States](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Biography/By_nationality#United_States), and a suitable section of [by profession](https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Biography/By_profession). Pick the closest category actually available; do not invent a category.
+2. Search that page for the proposed name first. Click **Edit** or **Edit source** beside the relevant heading. Add a brief, neutral request in the format used by nearby entries. Identify the subject, link the best independent sources, and disclose that you are the subject. Write your own factual description, checking it against the sources. Do not claim the sources are independent profiles if they are not. Use the citation or external-link style already on the page. In source editing, a plain external link can be written as `[https://example.org/article Publisher, article title]`; substitute the real source URL and title.
+3. Preview, check the links and disclosure, provide a simple edit summary such as “Request biography; subject disclosed”, and choose **Publish changes**. This publicly saves the list entry. Repeat in the other relevant category if appropriate and not duplicative. Keep the resulting URL.
+4. Check the page occasionally for changes or a response. A listing may remain unattended indefinitely. Do not repeatedly repost it. A volunteer may decide the sources do not support an article.
 
-## Step-by-Step
+## Route B: Submit a human-written draft to AfC
 
-1. Log in to Wikipedia.
-   - Go to `https://en.wikipedia.org/wiki/Special:CreateAccount`.
-   - Create an account or sign in to an existing account.
+1. Complete the source work above. Personally verify each statement against its cited source. Determine the authorship of any older prose; create compliant human-written prose from the underlying sources rather than pasting the uncertain project draft. Keep it concise, neutral, proportionate to reliable coverage, and in the writer's own words. Do not copy source text or upload a photograph without a suitable free license. See [biographies of living persons](https://en.wikipedia.org/wiki/Wikipedia:Biographies_of_living_persons) and [copyright](https://en.wikipedia.org/wiki/Wikipedia:Copyrights).
+2. Use [Article Wizard](https://en.wikipedia.org/wiki/Wikipedia:Article_wizard) or create a page in draft space, such as [Draft:Jeffrey Alderson](https://en.wikipedia.org/wiki/Draft:Jeffrey_Alderson), after checking that it is available. Wikipedia may offer a visual or source editor; follow its citation tools or source-editor help to insert an inline reference after each supported claim. Add a References section. Do not paste the historical local draft.
+3. Preview the page, verify the displayed references and links, and save it with **Publish page** or **Publish changes**. This saves a public draft; it does **not** by itself submit it for AfC or publish an encyclopedia article. Drafts are publicly visible. Do not upload private records or a local dossier.
+4. Open the draft's **Talk** tab and add a truthful conflict-of-interest disclosure, or ensure it is clearly disclosed on your user page and in the draft discussion. In a source editor use `~~~~` to sign talk-page comments. Save the discussion. You can use the disclosure in the preparation section, adapted to the facts.
+5. When the draft is ready, use its **Submit the draft for review!** button and follow the prompts. If the button is missing, Wikipedia says to use the [AfC submission wizard](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_creation/Submitting) or add `{{subst:submit}}` at the top in source editing and publish the change. Use one submission method; do not submit twice. Confirm the draft displays **“Review waiting, please be patient.”** If not, ask the [AfC Help desk](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Articles_for_creation/Help_desk). See [AfC submission guidance](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_creation#Submitting_for_review).
+6. Save the draft URL and monitor the draft and account notifications. There is no fixed review time. You may improve a pending draft without submitting it repeatedly. Drafts not edited by a person for six months may be deleted as abandoned, though restoration can normally be requested.
+7. **Accepted:** a reviewer moves it into the encyclopedia; it remains editable by others. For future changes, use the article's talk page and [conflict-of-interest edit requests](https://en.wikipedia.org/wiki/Wikipedia:Edit_requests#Conflict_of_interest). **Declined:** read the specific feedback, address it and resubmit if appropriate. **Rejected:** ask the reviewer for reconsideration if there is significant new evidence or you believe there was an error, before attempting to resubmit. Ask the AfC Help desk if the feedback is unclear.
 
-2. Add a COI disclosure.
-   - Go to your user page: `https://en.wikipedia.org/wiki/Special:MyPage`.
-   - Add the suggested user-page disclosure from `afc/submission_note.md`:
-
-```wikitext
-{{UserboxCOI|1=Jeffrey Alderson}}
-```
-
-3. Create the draft page.
-   - Go to `https://en.wikipedia.org/wiki/Draft:Jeffrey_Alderson`.
-   - If the page does not exist, choose the option to create it.
-   - Choose source editing or wikitext mode if Wikipedia offers a choice.
-   - Paste the full contents of `drafts/article_draft.wikitext`.
-   - Keep `{{subst:submit}}` at the top only when you are ready to submit for AfC review.
-
-4. Preview before saving.
-   - Use Wikipedia's preview button.
-   - Check that headings render correctly.
-   - Check that every citation appears in the References section.
-   - Check that the `{{subst:submit}}` template appears at the top only if you intend this save to submit the draft.
-   - Confirm that no private transcript files, local project paths, or source-dossier notes appear in the article text.
-   - Read the full draft in preview and make any needed human edits before submitting; do not submit text you have not personally reviewed against the cited sources.
-
-5. Save the draft.
-   - Use an edit summary such as:
-
-```text
-Creating COI-disclosed AfC draft based on published sources
-```
-
-6. Add a draft talk-page COI disclosure.
-   - Go to `https://en.wikipedia.org/wiki/Draft_talk:Jeffrey_Alderson`.
-   - Add the suggested draft talk-page disclosure from `afc/submission_note.md`:
-
-```wikitext
-== Conflict of interest disclosure ==
-I am Jeffrey Alderson, the subject of this draft. I have a conflict of interest and am submitting this through Articles for Creation for independent review. The draft relies on published, verifiable sources and is intended to avoid promotional claims.
-```
-
-7. Submit through Articles for Creation.
-   - Return to `https://en.wikipedia.org/wiki/Draft:Jeffrey_Alderson`.
-   - If `{{subst:submit}}` is already at the top of the draft, save the page with that template in place.
-   - If it is not present, add it at the top of the draft and save.
-   - In the edit summary or submission comment, use:
-
-```text
-Submitting through Articles for Creation. I am the subject of this draft and have disclosed my conflict of interest.
-```
-
-8. After submission.
-   - Watch the draft page and draft talk page.
-   - Respond to reviewer comments on the draft talk page, not by arguing for acceptance.
-   - If the draft is declined, use the reviewer feedback to revise the draft before resubmitting. Do not resubmit without making a substantive response to the reviewer concern.
-   - Do not move the draft to mainspace yourself.
-
-## Final Checks
-
-Before submitting, confirm:
-
-- The article draft is copied from `drafts/article_draft.wikitext`.
-- The article uses only published sources already embedded as citations.
-- The COI disclosure is on your user page or the draft talk page.
-- The draft does not cite private transcripts, local PDFs, or project files.
-- The draft does not cite private transcripts, project files, blocked source leads, or unverified source leads.
-- The article remains short, neutral, and non-promotional.
-- The current source dossier remains local project support, not a Wikipedia citation source.
-- You have personally reviewed the pasted draft and are not submitting unreviewed AI-generated text.
+Wikipedia volunteers make the editorial decision, and a published article is not controlled by its subject. Acceptance is not guaranteed. No submission has been made by this project.
