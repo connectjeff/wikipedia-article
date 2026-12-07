@@ -1,5 +1,7 @@
 # ConnectEDU Company Source Review for Jeffrey Alderson
 
+> December 7, 2026: The [Startup Intros source-list review](connectedu_startupintros_review.md) examines all 14 links and identifies possible confusion with a current similarly named domain. Use original sources and verify identities before relying on the profile.
+
 Scope: ConnectEDU company-background sources reviewed for the Jeffrey Alderson AfC proposal.
 
 ## Bottom Line
