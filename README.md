@@ -32,6 +32,10 @@ The subject's work spans education-technology research and data exchange, techni
 
 More reporting, including the 2025 transfer of the moderator's gavel, appears in the [Natick Town Meeting review](sources/natick_town_meeting_2025_2026.md). The [research review](afc/research_review_2026-12-07.md) explains the principal notability concern. A profile entirely about the subject is not mandatory, but sources should provide significant coverage, and several stories from one publisher are not automatically multiple independent sources.
 
+### Eduventures research cluster for review
+
+The [authorship review](sources/authorship_literature_review_2026-12-08.md) and [analyst-writing synthesis](sources/eduventures_analyst_writing_review_2026-12-08.md) collect 33 Encoura articles with Alderson bylines, his Eduventures LMS report, and citations to his student-data privacy article. For independent assessment, start with [Campus Technology's LMS report coverage](https://campustechnology.com/articles/2016/01/28/eduventures-publishes-report-on-learning-management-systems.aspx), [EDUCAUSE Review's citation](https://er.educause.edu/articles/2015/9/this-magic-moment-reflections-on-cybersecurity), and the [2018 conference paper citing the privacy article](https://5syn-thess2018.ekped.gr/praktika2018/V4_2018.pdf#page=140). The authored articles document his work but are affiliated sources; the outside citations vary in depth, and the underlying LMS report and conference paper's review status remain unverified. An editor can assess how much weight the cluster carries.
+
 ### Primary and affiliated material
 
 These records can help verify particular facts, but do not by themselves establish independent coverage:
@@ -46,9 +50,11 @@ For a living person, check every claim against the underlying published source, 
 
 ## Repository guide
 
-- [Source dossier](sources/source_dossier.md) · [CSV](dossier/source_dossier.csv) · [Excel](dossier/source_dossier.xlsx): source descriptions, links, assessments and citation leads. The spreadsheet and CSV are a working inventory, not a claim that each entry is suitable for Wikipedia.
+- [Source dossier](sources/source_dossier.md) · [CSV](dossier/source_dossier.csv) · [Excel](dossier/source_dossier.xlsx): source descriptions, links, assessments and citation leads. The spreadsheet and CSV are a working inventory, not a claim that each entry is suitable for Wikipedia. Their S9 ASEE status predates the December 8 authorship verification; see the authorship review for the current assessment.
 - [Source reviews](sources/): detailed notes grouped by topic, including [PESC](sources/pesc_sources.md), [education technology](sources/encoura_eduventures_sources.md), [Natick](sources/natick_town_meeting_2025_2026.md), [military interview](sources/natick_veterans_sources.md), [education](sources/education_sources.md), and [unverified leads](sources/unverified_publication_leads.md).
 - [Research review and plan](afc/research_review_2026-12-07.md): the December 2026 assessment; later source reviews may add evidence and should be read alongside it.
+- [Authorship literature review](sources/authorship_literature_review_2026-12-08.md): a reviewable inventory of the ASEE conference paper, industry research, published articles, and ambiguous scholarly-index name matches.
+- [Eduventures analyst writing](sources/eduventures_analyst_writing_review_2026-12-08.md): a topic synthesis of 33 author-confirmed Encoura articles and their published bylines.
 - [Submission guide](afc/submission_guide.md) · [checklist](afc/checklist.md) · [disclosure notes](afc/submission_note.md): practical instructions for requesting independent consideration.
 - [Historical draft](drafts/article_draft.wikitext) · [historical outline](drafts/outline_and_justification.md): research history only; see the AI-policy note above. The outdated June 2026 readiness assessment has been removed from this README; the prior version is available in Git history.
 - [`data/`](data/): captured source pages, extracted text and search inventories. Check the original publication and access status; local copies and this repository are not substitutes for reliable published sources.
